@@ -44,13 +44,13 @@
 
 	wget https://raw.githubusercontent.com/tenorediforza/configurations/refs/heads/main/vimrc -O ->> .vimrc
 
-#Make update script executable
-
-	chmod +x updates install_rustdesk config_rustdesk rustdesk_update_script  
-
 #Download bash_script_creator
 
-wget https://raw.githubusercontent.com/tenorediforza/bash_scripts/refs/heads/main/create_new_bash_script.sh > $HOME/Documents/scripts/create_new_bash_script.sh
+	wget https://raw.githubusercontent.com/tenorediforza/bash_scripts/refs/heads/main/create_new_bash_script.sh > $HOME/Documents/scripts/create_new_bash_script.sh	
+
+#Make all scripts executable
+
+	chmod +x *.sh  
 
 #NOTE:Copy and paste from clipboard feature in VIM. Make sure you have these packages installed:
 #	| wl-clipboard |	| xsel |	| xclip |
